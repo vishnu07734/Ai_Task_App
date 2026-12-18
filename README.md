@@ -69,7 +69,7 @@ SyncSaS Assessment/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vishnu07734/Ai_Task_App
 cd "SyncSaS Assessment"
 ```
 
